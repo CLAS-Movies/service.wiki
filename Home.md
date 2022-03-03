@@ -1,8 +1,5 @@
 ### De realizat:
-* CRUD Reviews (Andrei)
-* CRUD Movies  (Andrei)
-* CRUD WatchItem( Claudiu)
-* API for relationships 
+* 
 
 Colectii:
 * User
