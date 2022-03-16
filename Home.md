@@ -1,5 +1,15 @@
 ### De realizat:
-* 
+* IT GetAll Claudiu
+* IT Get Andrei
+* IT Insert Claudiu
+* IT Update Andrei
+* IT Delete Claudiu
+
+* PT GetAll Andrei
+* PT Get Claudiu
+* PT Insert Andrei
+* PT Update Claudiu
+* PT Delete Andrei
 
 Colectii:
 * User
