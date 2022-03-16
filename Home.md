@@ -7,10 +7,12 @@
 
 ### De realizat Performance Test:
 * PT GetAll Andrei
-* PT Get Claudiu
+* PT Get Andrei
 * PT Insert Andrei
-* PT Update Claudiu
-* PT Delete Andrei
+* PT GetAll Claudiu
+* PT Get Claudiu
+
+
 
 Colectii:
 * User
