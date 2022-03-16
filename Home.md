@@ -1,10 +1,11 @@
-### De realizat:
+### De realizat Integration Test:
 * IT GetAll Claudiu
 * IT Get Andrei
 * IT Insert Claudiu
 * IT Update Andrei
 * IT Delete Claudiu
 
+### De realizat Performance Test:
 * PT GetAll Andrei
 * PT Get Claudiu
 * PT Insert Andrei
